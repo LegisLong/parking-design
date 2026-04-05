@@ -1,0 +1,5 @@
+{
+  "name": "Bãi Xe Thông Minh",
+  "description": "Ứng dụng tìm và quản lý bãi đỗ xe thông minh",
+  "requestFramePermissions": ["geolocation"]
+}
